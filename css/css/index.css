@@ -1,0 +1,103 @@
+*::selection {
+  color: white;
+  background-color: #0c80ad;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+}
+
+header {
+    background-attachment: fixed;
+    background-image: url("../images/computer.jpg");
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.5rem;
+}
+
+main {
+    padding: 2rem;
+}
+
+footer {
+    background-color: #343a40;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    width: 100%;
+}
+
+.custom-text-start {
+    text-align: start !important;
+}
+
+.fade-in-text {
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.fade-in {
+    opacity: 1;
+}
+
+.style-button {
+    background-color: #343a40;
+    color: white;
+    border-radius: 4px;
+    border: 2px solid black;
+}
+
+.style-button:hover {
+    background-color: white;
+    color: #343a40;
+}
+
+.border-big {
+    border: 6px solid #343a40
+}
+
+.social-icons {
+    font-size: 24px;
+    margin: 10px;
+}
+
+.hover {
+    color: white;
+}
+
+.hover:hover {
+    color: #96220e;
+}
+
+.smaller {
+    font-size: 0.75rem
+}
+
+
+@media screen and (min-width: 768px) {
+    header h1 {
+        font-size: 3.5rem;
+    }
+
+    header p {
+        font-size: 2.0rem;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    header h1 {
+        font-size: 4.2rem;
+    }
+
+    header p {
+        font-size: 2.7rem;
+    }
+}

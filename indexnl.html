@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mijn Portfolio</title>
+
+  <!-- Bootstrap 5 CSS -->
+<link
+  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+  rel="stylesheet"
+  crossorigin="anonymous"
+/>
+
+
+  <!-- Font Awesome CSS -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/index.css" />
+
+</head>
+<body
+>
+  <!-- =============================
+       NAVBAR
+  ============================== -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-info fixed-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand" href="#home">Portfolio</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#over">Over mij</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projecten</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="internshipnl.html">Stage</a>
+            </li>
+          </ul>
+
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="indexnl.html">Nederlands</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">English</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- =============================
+         HERO / INTRODUCTIE
+    ============================== -->
+    <section
+    id="home"
+      class="py-5 bg-info text-white text-center"
+      style="padding-top: 100px; margin-bottom: 3rem;"
+    >
+      <div class="container mt-5">
+        <h1 class="display-4 fade-in-text mb-4">Welkom op mijn Portfolio</h1>
+        <p class="lead fade-in-text">
+          Deze portfolio vormt het sluitstuk van mijn opleiding Toegepaste Informatica aan Thomas More
+          hogeschool. Hier vind je een overzicht van mijn projecten, certificaten en ervaringen die ik
+          tijdens mijn studie heb opgedaan. Laat je inspireren door wat ik heb gebouwd en ontdek hoe ik
+          mijn kennis en vaardigheden heb ingezet in de praktijk.
+        </p>
+        <hr class="border-light my-4" />
+        <p class="fade-in-text">
+          Scroll gerust naar beneden om meer te lezen over mij, mijn projecten en hoe je contact met me kunt
+          opnemen.
+        </p>
+      </div>
+    </section>
+  </header>
+
+  <!-- =============================
+       MAIN CONTENT
+  ============================== -->
+  <main>
+    <!-- =============================
+         OVER MIJ
+    ============================== -->
+    <section id="over" class="py-5">
+      <div class="container">
+        <div class="row align-items-center gx-5">
+          <!-- Afbeelding -->
+          <div class="col-12 col-lg-6 mb-4 mb-lg-0 fade-in-text">
+            <img
+              src="images/FlorisWeb.jpg"
+              class="img-fluid rounded shadow-sm"
+              alt="Foto van Floris Van Rooy"
+            />
+          </div>
+
+          <!-- Tekst -->
+          <div class="col-12 col-lg-6 fade-in-text">
+            <h2 class="mb-4">Over Mij</h2>
+            <p>
+              Ik ben een twintig jaar oude student uit België en volg een professionele bachelor Toegepaste
+              Informatica met focus op Application Development aan Thomas More hogeschool. Sinds mijn eerste
+              programmeerervaring in de middelbare school ben ik gefascineerd door het verwerken van logica en
+              algoritmen in functionele software.
+            </p>
+
+            <p>
+              Tijdens mijn opleiding heb ik onder andere gewerkt met frameworks zoals Spring Boot (Java) en
+              .NET (C#) om backend-systemen te bouwen. Daarnaast experimenteer ik regelmatig met frontend-
+              technologieën zoals React en Bootstrap om dynamische en responsieve user interfaces te realiseren.
+              Dit heeft me geleerd om zowel zelfstandig als in teamverband problemen op te pakken en op te
+              lossen.
+            </p>
+
+            <p>
+              In mijn leertraject heb ik ook een stage gelopen bij een lokaal softwarebedrijf, waar ik aan de
+              implementatie van nieuwe features heb bijgedragen en bugs heb gedetecteerd en opgelost in een
+              modulair systeem. Die ervaring gaf me inzicht in versiebeheer (Git), Agile-werkwijzen en
+              professionele code-reviewprocessen.
+            </p>
+
+            <p>
+              Download mijn CV voor een compleet overzicht van mijn opleidingen, vaardigheden, persoonlijk
+              profiel en projecten.
+            </p>
+            <a
+              href="Files/CV_FlorisVanRooy.pdf"
+              class="btn btn-primary mt-2"
+              target="_blank"
+            >
+              Bekijk en download mijn CV
+            </a>
+
+            <div class="contact-card mt-5 p-4 border rounded shadow-sm">
+              <h3 class="mb-3">Contact</h3>
+              <div class="mb-2">
+                <strong>Floris Van Rooy</strong>
+              </div>
+              <div class="mb-2">
+                <i class="fas fa-phone-alt me-2"></i>
+                <a href="tel:+32472050880" class="text-dark text-decoration-none"
+                  >+32 472 05 08 80</a
+                >
+              </div>
+              <div class="mb-3">
+                <i class="fas fa-envelope me-2"></i>
+                <a
+                  href="mailto:florisvanrooy@gmail.com"
+                  class="text-dark text-decoration-none"
+                  >florisvanrooy@gmail.com</a
+                >
+              </div>
+              <div class="social-icons">
+                <a
+                  href="https://www.linkedin.com/in/floris-van-rooy-07a4ba253/"
+                  target="_blank"
+                  class="me-3 text-dark text-decoration-none icon-hover"
+                  ><i class="fab fa-linkedin fa-lg"></i
+                ></a>
+                <a
+                  href="https://www.instagram.com/florisvanrooy/"
+                  target="_blank"
+                  class="me-3 text-dark text-decoration-none icon-hover"
+                  ><i class="fab fa-instagram fa-lg"></i
+                ></a>
+                <a
+                  href="https://www.youtube.com/channel/UC7KJx6gMXCRrwfVdI7yhX7Q"
+                  target="_blank"
+                  class="text-dark text-decoration-none icon-hover"
+                  ><i class="fab fa-youtube fa-lg"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================
+         PROJECTEN
+    ============================== -->
+    <section id="projects" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="mb-4 mt-4 text-center fade-in-text">Projecten</h2>
+        <div class="row g-4">
+          <!-- RoomService -->
+          <div class="col-12 col-sm-6 col-lg-4 fade-in-text">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="images/Roomservice.png"
+                class="card-img-top img-fluid"
+                alt="Screenshot van RoomService-reservering"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">RoomService</h5>
+                <p class="card-text small">
+                  Java + Angular kantoorstoel-reserveringsapp met AI-gestuurde suggesties.
+                </p>
+                <button
+                  class="btn btn-custom mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#RSModal"
+                >
+                  Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Olense Feesten -->
+          <div class="col-12 col-sm-6 col-lg-4 fade-in-text">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="images/OlenseFeesten.png"
+                class="card-img-top img-fluid"
+                alt="Screenshot van Olense Feesten festivalapp"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Olense Feesten</h5>
+                <p class="card-text small">
+                  Ontdek Olense Feesten: bekijk volledige line-ups, navigeer door de terreinplattegrond en
+                  koop tickets. Allemaal in één strakke Angular & .NET app.
+                </p>
+                <button
+                  class="btn btn-custom mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#OFModal"
+                >
+                  Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- PHP Web App -->
+          <div class="col-12 col-sm-6 col-lg-4 fade-in-text">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="images/PHP.PNG"
+                class="card-img-top img-fluid"
+                alt="PHP webapplicatie"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Digitale Innovatie Web App</h5>
+                <p class="card-text small">
+                  Samenwerkende PHP-webapplicatie: ontworpen CRUD-modules, code herschreven, features
+                  getest.
+                </p>
+                <button
+                  class="btn btn-custom mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#PHPModal"
+                >
+                  Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ERD Diagram -->
+          <div class="col-12 col-sm-6 col-lg-4 fade-in-text">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="images/DataModel.PNG"
+                class="card-img-top img-fluid"
+                alt="ERD-model"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Entity Relationship Diagram</h5>
+                <p class="card-text small">
+                  Teamproject: analyseerde vereisten & bouwde een volledige ERD ter ondersteuning van
+                  CRUD in PHP.
+                </p>
+                <button
+                  class="btn btn-custom mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#ERDModal"
+                >
+                  Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI Project -->
+          <div class="col-12 col-sm-6 col-lg-4 fade-in-text">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="images/AI.PNG"
+                class="card-img-top img-fluid"
+                alt="AI model voorspellingen"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">AI Classificatie</h5>
+                <p class="card-text small">
+                  Deep-learning model om kattensoorten (huiskat, luipaard, …) te classificeren via
+                  transfer learning.
+                </p>
+                <button
+                  class="btn btn-custom mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#AIModal"
+                >
+                  Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kotlin Certificaat -->
+          <div class="col-12 col-sm-6 col-lg-4 fade-in-text">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="images/Certificate.png"
+                class="card-img-top img-fluid"
+                alt="Certificaat van de Coursera Kotlin cursus"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Kotlin certificaat</h5>
+                <p class="card-text small">
+                  Het officiële certificaat van de Coursera Kotlin cursus.
+                </p>
+                <button
+                  class="btn btn-custom mt-auto"
+                  data-bs-toggle="modal"
+                  data-bs-target="#CertificateModal"
+                >
+                  Details
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- =============================
+           MODALS
+      ============================== -->
+
+      <!-- RoomService Modal -->
+      <div
+        class="modal fade"
+        id="RSModal"
+        tabindex="-1"
+        aria-labelledby="RSModalLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="RSModalLabel">RoomService</h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Sluiten"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <p>
+                RoomService is een applicatie voor medewerkers om zitplaatsen te reserveren,
+                gedeployed op AWS, met een Java-backend en Angular-frontend. De app gebruikt AI om
+                optimale boektijden te suggereren op basis van eerder gedrag. Deze app werd gemaakt
+                voor Forward & Elision. Ik hielp bij de ontwikkeling van de Angular-applicatie,
+                ontwierp en implementeerde de UI voor het reserveringsproces, koppelde de REST-endpoints
+                voor CRUD-operaties en zorgde voor een vlotte en responsieve gebruikerservaring. Door
+                dit project af te ronden heb ik mijn Angular-vaardigheden (componenten, services,
+                routing), API-integratie, communicatievaardigheden en teamwerkvaardigheden verbeterd.
+                <br />
+                De promotievideo voor deze applicatie kan je hier terugvinden:
+                <a target="_blank" href="https://youtu.be/S09YUSauJ0A"
+                  >https://youtu.be/S09YUSauJ0A</a
+                >. <br />
+                De functionaliteiten van de applicatie kan je hier terugvinden:
+                <a target="_blank" href="https://youtu.be/Zk5vZ3-tco4"
+                  >https://youtu.be/Zk5vZ3-tco4</a
+                >.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Olense Feesten Modal -->
+      <div
+        class="modal fade"
+        id="OFModal"
+        tabindex="-1"
+        aria-labelledby="OFModalLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="OFModalLabel">Olense Feesten Festival App</h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Sluiten"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <p>
+                Voor het vak Angular hebben we “Olense Feesten” als team gebouwd, een festivalapplicatie
+                met een Angular frontend en .NET backend. Gebruikers kunnen het programma bekijken, een
+                interactieve kaart gebruiken en tickets kopen door hun gegevens in te vullen. Ik werkte
+                aan de volledige stack: Angular-componenten voor lijstweergave en kaartintegratie,
+                .NET API-endpoints voor gegevens en ticketverwerking, en zorgde voor een vloeiende
+                gebruikerservaring. We verwerkten grote datasets voor filtering, integreerden de Deezer
+                API om een preview van nummers af te spelen en leverden een gebruiksvriendelijke,
+                responsieve app.
+                <br />
+                Een demo van de applicatie is hier terug te vinden:
+                <a target="_blank" href="https://youtu.be/2ib9H2yFdIs"
+                  >https://youtu.be/2ib9H2yFdIs</a
+                >.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- AI Modal -->
+      <div
+        class="modal fade"
+        id="AIModal"
+        tabindex="-1"
+        aria-labelledby="AIModalLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="AIModalLabel">AI Classificatie</h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Sluiten"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <p>
+                Voor het vak AI heb ik een Deep Learning-algoritme gemaakt met transfer learning. Dit
+                model kan kattensoorten (huiskat, luipaard, jachtluipaard, leeuw en tijger)
+                classificeren op basis van een afbeelding. Tijdens dit project leerde ik hoe je een Deep
+                Learning-model bouwt en traint met gelabelde afbeeldingen. Ik leerde ook over Data
+                Augmentation en hoe transfer learning gebruikmaakt van een bestaand model.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ERD Modal -->
+      <div
+        class="modal fade"
+        id="ERDModal"
+        tabindex="-1"
+        aria-labelledby="ERDModalLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="ERDModalLabel">Entity Relationship Diagram</h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Sluiten"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <p>
+                In teamverband voor het vak Requirements Analysis analyseerden we een project en maakten we
+                een ERD in de analysefase. Dit deden we om de juiste functionaliteiten te bepalen en om
+                een correcte en relevante database en werkende CRUD-functionaliteiten in PHP te maken.
+                Tijdens dit project analyseerde en beschreef ik meerdere functionaliteiten in Use Case
+                Model notatie en maakte ik het ERD. Je kan het volledige analyserapport hier terugvinden:
+                <a
+                  href="Files/Analyse-en-ontwerprapport.pdf"
+                  target="_blank"
+                  >Download analysis</a
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PHP Modal -->
+      <div
+        class="modal fade"
+        id="PHPModal"
+        tabindex="-1"
+        aria-labelledby="PHPModalLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="PHPModalLabel">Digitale Innovatie Web App</h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Sluiten"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <p>
+                Voor het vak Project PHP maakten we als team een webapplicatie. Deze app werd
+                ontwikkeld voor de major ‘Digitale Innovatie’ aan onze school. In deze webapplicatie
+                ontwikkelde ik meerdere functionaliteiten, corrigeerde ik code van teamgenoten en
+                herschreef ik deze waar nodig efficiënter of leesbaarder. Tijdens het project leerde ik
+                samenwerken, CRUD-functionaliteiten maken en elke functie van de app controleren en
+                testen om zeker te zijn dat alles werkte zoals bedoeld.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certificaat Modal -->
+      <div
+        class="modal fade"
+        id="CertificateModal"
+        tabindex="-1"
+        aria-labelledby="CertificateModalLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="CertificateModalLabel">Kotlin certificaat</h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Sluiten"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <p>
+                Voor het vak Professional skills werd ik aangespoord om een extra opleiding te volgen.
+                Ik heb gekozen om een extra cursus Kotlin te volgen van de website Coursera. Dit is omdat
+                we tijdens de opleiding op school geen vak van Kotlin hadden, maar ik hier toch graag
+                meer over te weten wilde komen. Tijdens deze Kotlin cursus van Coursera kreeg ik uitleg
+                in de vorm van instructievideo's, kreeg ik oefeningen die ik zelf kon maken om te zien of
+                ik de leerstof begreep en kon ik zelfs de oefeningen die ik heb gemaakt uploaden zodat
+                ze automatisch werden nagekeken zodat je wist of ze correct waren of niet.
+                <br />
+                Het certificaat dat ik van deze cursus heb gekregen vindt je hier terug:
+                <a href="images/Certificate.png" target="_blank">Kotlin certificaat</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =============================
+       FOOTER
+  ============================== -->
+  <footer class="text-center py-4">
+    <p>&copy; 2025 Portfolio | Designed by Floris Van Rooy</p>
+  </footer>
+
+  <!-- =============================
+       SCRIPTS
+  ============================== -->
+  <!-- Bootstrap 5 JS & Popper -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+    crossorigin="anonymous"
+  ></script>
+
+  <!-- Font Awesome JS (om icon-animaties goed te krijgen indien nodig) -->
+  <script
+    src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/js/all.min.js"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  ></script>
+
+  <!-- Custom JS voor fade-in bij scrollen -->
+  <script src="js/index.js"></script>
+</body>
+</html>

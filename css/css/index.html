@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/index.css">
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+    <meta name="msapplication-TileColor" content="#603cba">
+    <meta name="theme-color" content="#ffffff">
+</head>
+<body>
+<header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <a class="navbar-brand" href="#">Portfolio</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <div>
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#over">About me</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#studies">Studies</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#project">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="ml-lg-auto">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="indexnl.html">Nederlands</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">English</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </nav>
+    <div class=" d-flex flex-wrap min-vh-100 w-100 align-items-center text-center justify-content-center text-white mb-5">
+        <div class="row">
+            <div class="col-12 text-center">
+                <h1 class="mb-4">Floris Van Rooy</h1>
+                <p class="mb-4">Application Developer</p>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="overflow-hidden text-center m-0 w-100 p-0">
+    <section id="over" class="mb-5 p-lg-0 p-3">
+        <div class="row align-items-center fade-in-text">
+            <div class="col-12 col-lg-6 mb-4 mb-lg-0 p-0">
+                <img class="img-fluid" src="images/FlorisWeb.jpg" alt="Picture of myself">
+            </div>
+            <div class="col-lg-1 d-xl-none"></div>
+            <div class="col-12 col-lg-4 custom-text-start container">
+                <h2 class="mb-4">About me</h2>
+                <p>Thank you for reading this. I'm a 19-year-old student from Belgium, and I'm currently sutdying
+                    Application Development and AI at Thomas More college. I love programming and I like programming
+                    small applications in my free time. I have a lot of experience coding in C#. I have also experimented
+                    with Unity Game Development (C#) to make my own games. I'm never affraid to face a challenge and
+                    I'm eager to learn everything there is to know about IT.
+                </p>
+                <a class="style-button px-4 py-2 text-decoration-none" href="Files/CV_FlorisVanRooy.pdf" download>Download my CV</a>
+            </div>
+            <div class="col-lg-1"></div>
+
+        </div>
+    </section>
+
+    <section id="studies" class="container custom-text-start mt-5 p-lg-0 p-3">
+        <h2 class="fade-in-text">Studies</h2>
+        <div>
+            <ul>
+                <li class="fade-in-text"><h5>2023-present: Application Development en AI</h5>
+                    <p>Professional skills development, advanced programming and coding, Linux webservices, applications in PHP, Requirements analysis en Data science.</p>
+                </li>
+                <li class="fade-in-text"><h5>2022-2023: Applied Computer Science</h5>
+                    <p>Professional skills development, basic programming en coding, webdesign with javascript and photoshop, Internet of Things, Networking essentials, Windows and Linux CLI basics and Security essentials of application security en online security.</p>
+                </li>
+                <li class="fade-in-text"><h5>2020-2022: Business and IT Management</h5>
+                    <p>Programming in C# (Object-Oriented), HTML, CSS, SQL and Big Data in PowerBI. Project webdesign for a fictional company with an SQLite database and HTML Cookies</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="project" class="mt-5">
+        <h2 class="mb-3">Projects</h2>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="card h-100 d-flex flex-column justify-content-between border-big"> <!-- Added d-flex and flex-column classes for flexbox -->
+                        <img src="images/PiTrap.jpg" class="card-img-top img-fluid mt-3" alt="OrangePi mouse trap"> <!-- Added img-fluid class to make the image responsive -->
+                        <div class="card-body">
+                            <h5 class="card-title">PiTrap</h5>
+                            <p class="card-text">I made a mousetrap that automatically closes when a mouse is detected
+                                using an ultrasonic sensor. Once a mouse is detected, a notification is sent and the light
+                                turns on. I achieved this using an OrangePi.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="card h-100 d-flex flex-column justify-content-between border-big"> <!-- Added d-flex and flex-column classes for flexbox -->
+                        <img src="images/DataScience.png" class="card-img-top img-fluid mt-3" alt="Image 1"> <!-- Added img-fluid class to make the image responsive -->
+                        <div class="card-body">
+                            <h5 class="card-title">Travelling application</h5>
+                            <p class="card-text">
+                                I made an application for DevOps & Security where the user can choose from a few countries
+                                and flights that are stored in an SQLite database. Then the total price is calculated
+                                and shown. For this project, I used a GitHub CI/CD pipeline to automate the code deployment.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="card h-100 d-flex flex-column justify-content-between border-big"> <!-- Added d-flex and flex-column classes for flexbox -->
+                        <img src="images/DataModel.PNG" class="card-img-top img-fluid mt-3" alt="Image 1"> <!-- Added img-fluid class to make the image responsive -->
+                        <div class="card-body">
+                            <h5 class="card-title">Entity Relationship Diagram</h5>
+                            <p class="card-text">We made an ERD of a project as a team during the analysing phase of the
+                                project to make sure the database and CRUD use cases are made correctly when programming them in PHP.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Add more card columns for additional images -->
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class=" mt-5 bg-info text-white py-5">
+        <h2 class="fade-in-text">Contact</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-6 text-center">
+                <h5 class="fade-in-text">Floris Van Rooy</h5>
+                <p class="fade-in-text">Phone: +32 472 05 08 80</p>
+                <p class="fade-in-text">E-mail: <a href="mailto:florisvanrooy@gmail.com" class="text-white">florisvanrooy@gmail.com</a></p>
+                <div class="social-icons fade-in-text">
+                    <a href="https://www.linkedin.com/in/floris-van-rooy-07a4ba253/" target="_blank" class="mx-2 text-decoration-none hover">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://www.instagram.com/florisvanrooy/" target="_blank" class="mx-2 text-decoration-none hover">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.youtube.com/channel/UC7KJx6gMXCRrwfVdI7yhX7Q" target="_blank" class="mx-2 text-decoration-none hover">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2023 Portfolio | Designed by Floris Van Rooy</p>
+</footer>
+
+<!-- Bootstrap JS and jQuery -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/js/all.min.js"></script>
+
+<script src="js/index.js"></script>
+</body>
+</html>
